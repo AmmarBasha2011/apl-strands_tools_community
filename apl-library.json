@@ -1,0 +1,20 @@
+{
+  "name": "strands_tools_community",
+  "package": "strands-tools-community",
+  "version": "1.0.0",
+  "title": "مكتبة strands_tools_community للغة APL",
+  "description": "مكتبة strands_tools_community للغة APL. كلمات عربية للغة APL تلف حزمة strands_tools_community.",
+  "entry": "strands_tools_community_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "strands-tools-community"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "strands_tools_community"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-strands_tools_community"
+}
