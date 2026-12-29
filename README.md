@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة strands_tools_community للغة APL
 
 مكتبة strands_tools_community للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `strands_tools_community`.
